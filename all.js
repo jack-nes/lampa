@@ -8,7 +8,7 @@
       Lampa.Utils.putScriptAsync(
         [
 
-          "http://wtch.ch/m", //Онлайн без преміум
+          //"http://wtch.ch/m", //Онлайн без преміум
           "https://lampame.github.io/main/bo.js", // Бандера Онлайн
           
           "https://вашепосилання",
